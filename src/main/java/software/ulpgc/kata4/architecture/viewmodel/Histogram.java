@@ -18,23 +18,10 @@ public class Histogram implements Iterable<Integer>{
         value.put(bin, count(bin) + 1);
     }
 
-    public Integer count(int bin) {
-        return value.getOrDefault(bin,0);
-
-    }
+    public Integer count(int bin) { return value.getOrDefault(bin,0); }
 
     @Override
-    public Iterator<Integer> iterator() {
-        return value.keySet().iterator();
-    }
-
-    public int size(){
-        return value.size();
-    }
-
-    public boolean isEmpty(){
-        return value.isEmpty();
-    }
+    public Iterator<Integer> iterator() { return value.keySet().iterator(); }
 
     public String title() { return labels.getOrDefault("title", ""); }
 
